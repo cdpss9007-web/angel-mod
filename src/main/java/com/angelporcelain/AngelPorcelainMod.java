@@ -21,8 +21,9 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public class AngelPorcelainMod {
     public static final String MOD_ID = "angelporcelain";
 
-    public static final DeferredRegister.Entities ENTITY_TYPES =
-            DeferredRegister.createEntities(MOD_ID);
+    public static final DeferredRegister<EntityType<?>> ENTITY_TYPES =
+            DeferredRegister.create(Registries.ENTITY_TYPE, MOD_ID);
+
 
     public static final DeferredRegister.Items ITEMS =
             DeferredRegister.createItems(MOD_ID);
